@@ -1,0 +1,1 @@
+- i++ and i= i+1 is increment the value but the second one check the type of i as well because if we add byte to 1 (int) out put should be int only but as we need byte the type casting would be required. 
