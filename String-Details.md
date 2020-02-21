@@ -19,3 +19,12 @@ This means that whenever we create a String if all the characters of the String 
 In other cases, if any character requires more than 8-bits to represent it, all the characters are stored using two bytes for each — UTF-16 representation.
 
 So basically, whenever possible, it’ll just use a single byte for each character.
+
+In Java 9 String class implementation, the length is calculated as:
+
+_public int length() {_
+    _return value.length >> coder;_
+_}_
+
+_If the String contains only LATIN-1, the value of the coder will be 0 so the length of the String will be the same as the length of the byte array._
+_In other cases, if the String is in UTF-16 representation, the value of coder will be 1, and hence the length will be half the size of the actual byte array._
