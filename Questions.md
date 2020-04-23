@@ -13,5 +13,9 @@ Input: arr[] = {1, 2, 1, 3, 4, 2, 3};
 Output: 3 4 4 3
 
 7.Count all possible paths from top left to bottom right of a mXn matrix
+8 - Square root using , binary search and other way. 
+9 - binary search both recursion and no recursive.
+10 - merge sort. with extra space with extra space.
+11- 
 The problem is to count all the possible paths from top left to bottom right of a mXn matrix with the constraints that from each cell you can either move only to right or down
 
